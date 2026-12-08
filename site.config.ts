@@ -9,11 +9,12 @@ export const site: SiteConfig = {
   siteUrl: "https://balloon-boutique-toronto-ca.vercel.app",
 
   theme: {
+    wordmark: "display",
     preset: "floral-elegant",
     colors: { accent: "#d850a0" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Custom balloon decor in Toronto and the GTA",
